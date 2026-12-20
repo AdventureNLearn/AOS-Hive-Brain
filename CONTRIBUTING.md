@@ -33,3 +33,7 @@ Claims in docs and UI should stay honest:
 
 - Supported / Unproven / Disputed  
 - Human final call remains non-negotiable  
+
+## Licensing boundaries
+
+MITNC-1.0 applies only to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned material, upstream licenses, dependencies, public seed packs, archived releases and third-party references retain their existing terms. Confidential material and user decision records are excluded. Existing OPSEC, security, evidence and human final decision safeguards remain unchanged.
