@@ -6,7 +6,7 @@
 > **Class:** PUBLIC · OPSEC-clean · Human decision  
 > **Release:** **v0.2.0** · seed `2026-08-10-r02`
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE-MITNC)
 [![Release](https://img.shields.io/badge/release-v0.2.0-violet.svg)](./CHANGELOG.md)
 [![Credits](https://img.shields.io/badge/credits-contributors%20%26%20platforms-informational.svg)](./CREDITS.md)
 
@@ -133,7 +133,9 @@ Steward, contributors, and **guiding platforms** (with honest “not powered by�
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0); retained MIT grants: [LICENSE](LICENSE).
+
+MITNC-1.0 applies only to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned material, upstream licenses, dependencies, public seed packs, archived releases and third-party references retain their existing terms. Confidential material and user decision records are excluded. Existing OPSEC, security, evidence and human final decision safeguards remain unchanged.
 
 ---
 
